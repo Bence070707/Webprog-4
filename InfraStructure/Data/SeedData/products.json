@@ -1,0 +1,263 @@
+[
+  {
+    "Name": "ProLine Csavarhúzó PH1",
+    "Description": "Magas minőségű, krómozott acél csavarhúzó ergonomikus markolattal.",
+    "Price": 1200,
+    "PictureUrl": "/images/products/csavarhuzo1.png",
+    "Type": "Szerszám",
+    "Brand": "ProLine",
+    "QuantityInStock": 45
+  },
+  {
+    "Name": "ProLine Csavarhúzó PH2",
+    "Description": "Tartós, csúszásmentes markolatú csavarhúzó háztartási használatra.",
+    "Price": 1300,
+    "PictureUrl": "/images/products/csavarhuzo2.png",
+    "Type": "Szerszám",
+    "Brand": "ProLine",
+    "QuantityInStock": 38
+  },
+  {
+    "Name": "FixMaster Csavarhúzó Torx T10",
+    "Description": "Torx fejű csavarhúzó precíz műhelymunkákhoz.",
+    "Price": 1500,
+    "PictureUrl": "/images/products/csavarhuzo3.png",
+    "Type": "Szerszám",
+    "Brand": "FixMaster",
+    "QuantityInStock": 29
+  },
+  {
+    "Name": "FixMaster Csavarhúzó Torx T15",
+    "Description": "Masszív, hosszú élettartamú Torx csavarhúzó.",
+    "Price": 1600,
+    "PictureUrl": "/images/products/csavarhuzo4.png",
+    "Type": "Szerszám",
+    "Brand": "FixMaster",
+    "QuantityInStock": 34
+  },
+  {
+    "Name": "HammerPro Kalapács 300g",
+    "Description": "Kényelmes gumi markolattal és edzett acél fejjel.",
+    "Price": 2500,
+    "PictureUrl": "/images/products/kalapacs1.png",
+    "Type": "Szerszám",
+    "Brand": "HammerPro",
+    "QuantityInStock": 22
+  },
+  {
+    "Name": "HammerPro Kalapács 500g",
+    "Description": "Univerzális kalapács háztartási és műhely felhasználásra.",
+    "Price": 2800,
+    "PictureUrl": "/images/products/kalapacs2.png",
+    "Type": "Szerszám",
+    "Brand": "HammerPro",
+    "QuantityInStock": 17
+  },
+  {
+    "Name": "SteelFix Csavar M4x20",
+    "Description": "Rozsdamentes acél csavar általános szerelésekhez (10 db).",
+    "Price": 600,
+    "PictureUrl": "/images/products/csavar1.png",
+    "Type": "Kötőelem",
+    "Brand": "SteelFix",
+    "QuantityInStock": 120
+  },
+  {
+    "Name": "SteelFix Csavar M4x30",
+    "Description": "Erős tartású, horganyzott acél csavar (10 db).",
+    "Price": 650,
+    "PictureUrl": "/images/products/csavar2.png",
+    "Type": "Kötőelem",
+    "Brand": "SteelFix",
+    "QuantityInStock": 115
+  },
+  {
+    "Name": "SteelFix Csavar M5x20",
+    "Description": "Általános szerkezeti felhasználásra (10 db).",
+    "Price": 700,
+    "PictureUrl": "/images/products/csavar3.png",
+    "Type": "Kötőelem",
+    "Brand": "SteelFix",
+    "QuantityInStock": 140
+  },
+  {
+    "Name": "SteelFix Csavar M5x40",
+    "Description": "Hosszabb csavar horganyzott kivitelben (10 db).",
+    "Price": 750,
+    "PictureUrl": "/images/products/csavar4.png",
+    "Type": "Kötőelem",
+    "Brand": "SteelFix",
+    "QuantityInStock": 95
+  },
+  {
+    "Name": "NailPro Szög 2.5cm",
+    "Description": "Általános felhasználásra alkalmas szög (50 db).",
+    "Price": 400,
+    "PictureUrl": "/images/products/szog1.png",
+    "Type": "Kötőelem",
+    "Brand": "NailPro",
+    "QuantityInStock": 200
+  },
+  {
+    "Name": "NailPro Szög 3cm",
+    "Description": "Erős rögzítésre tervezett horganyzott szög (50 db).",
+    "Price": 450,
+    "PictureUrl": "/images/products/szog2.png",
+    "Type": "Kötőelem",
+    "Brand": "NailPro",
+    "QuantityInStock": 180
+  },
+  {
+    "Name": "NailPro Szög 4cm",
+    "Description": "Alkalmas fa- és falemezek összekötésére (50 db).",
+    "Price": 500,
+    "PictureUrl": "/images/products/szog3.png",
+    "Type": "Kötőelem",
+    "Brand": "NailPro",
+    "QuantityInStock": 160
+  },
+  {
+    "Name": "DrillMaster Fúrógép 600W",
+    "Description": "Kompakt, erős fúrógép alapvető háztartási munkákhoz.",
+    "Price": 18000,
+    "PictureUrl": "/images/products/furogep1.png",
+    "Type": "Gép",
+    "Brand": "DrillMaster",
+    "QuantityInStock": 14
+  },
+  {
+    "Name": "DrillMaster Fúrógép 850W",
+    "Description": "Erőteljes motorral és fordulatszám-szabályzással.",
+    "Price": 24000,
+    "PictureUrl": "/images/products/furogep2.png",
+    "Type": "Gép",
+    "Brand": "DrillMaster",
+    "QuantityInStock": 10
+  },
+  {
+    "Name": "DrillMaster Ütvefúró 900W",
+    "Description": "Falazat fúrására alkalmas, tartós ütvefúró rendszerrel.",
+    "Price": 32000,
+    "PictureUrl": "/images/products/furogep3.png",
+    "Type": "Gép",
+    "Brand": "DrillMaster",
+    "QuantityInStock": 8
+  },
+  {
+    "Name": "SafeGuard Védőszemüveg Basic",
+    "Description": "Könnyű, karcálló védőszemüveg barkács munkákhoz.",
+    "Price": 1800,
+    "PictureUrl": "/images/products/vedoszemuveg1.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "SafeGuard",
+    "QuantityInStock": 42
+  },
+  {
+    "Name": "SafeGuard Védőszemüveg Pro",
+    "Description": "Páraálló bevonattal, állítható pánttal.",
+    "Price": 2800,
+    "PictureUrl": "/images/products/vedoszemuveg2.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "SafeGuard",
+    "QuantityInStock": 35
+  },
+  {
+    "Name": "SafeGuard Oldalsó Védelemmel",
+    "Description": "Kiterjesztett oldalvédelemmel a nagyobb biztonságért.",
+    "Price": 3200,
+    "PictureUrl": "/images/products/vedoszemuveg3.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "SafeGuard",
+    "QuantityInStock": 28
+  },
+  {
+    "Name": "WorkSafe Munkakesztyű S",
+    "Description": "Kopásálló, kényelmes munkakesztyű méret S.",
+    "Price": 1200,
+    "PictureUrl": "/images/products/kesztyu1.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "WorkSafe",
+    "QuantityInStock": 50
+  },
+  {
+    "Name": "WorkSafe Munkakesztyű M",
+    "Description": "Rugalmas, légáteresztő kesztyű általános használatra.",
+    "Price": 1300,
+    "PictureUrl": "/images/products/kesztyu2.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "WorkSafe",
+    "QuantityInStock": 47
+  },
+  {
+    "Name": "WorkSafe Munkakesztyű L",
+    "Description": "Masszív kivitelű kesztyű nagyobb munkákhoz.",
+    "Price": 1500,
+    "PictureUrl": "/images/products/kesztyu3.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "WorkSafe",
+    "QuantityInStock": 43
+  },
+  {
+    "Name": "ProLine Csavarhúzó Készlet 6 db",
+    "Description": "Komplett csavarhúzó szett különböző fejekkel.",
+    "Price": 4800,
+    "PictureUrl": "/images/products/csavarhuzo5.png",
+    "Type": "Szerszám",
+    "Brand": "ProLine",
+    "QuantityInStock": 20
+  },
+  {
+    "Name": "HammerPro Gumikalapács",
+    "Description": "Nem hagy nyomot, ideális összeszerelési munkákhoz.",
+    "Price": 2200,
+    "PictureUrl": "/images/products/kalapacs3.png",
+    "Type": "Szerszám",
+    "Brand": "HammerPro",
+    "QuantityInStock": 19
+  },
+  {
+    "Name": "SteelFix Facsavar 3x20",
+    "Description": "Kiváló tartást biztosító facsavar (30 db).",
+    "Price": 550,
+    "PictureUrl": "/images/products/csavar5.png",
+    "Type": "Kötőelem",
+    "Brand": "SteelFix",
+    "QuantityInStock": 150
+  },
+  {
+    "Name": "NailPro Szög 5cm",
+    "Description": "Nagyobb terheléshez ajánlott, edzett szög (30 db).",
+    "Price": 600,
+    "PictureUrl": "/images/products/szog4.png",
+    "Type": "Kötőelem",
+    "Brand": "NailPro",
+    "QuantityInStock": 130
+  },
+  {
+    "Name": "DrillMaster Akkus Fúró 18V",
+    "Description": "Kompakt, hordozható akkus fúró 2 akkuval.",
+    "Price": 42000,
+    "PictureUrl": "/images/products/furogep4.png",
+    "Type": "Gép",
+    "Brand": "DrillMaster",
+    "QuantityInStock": 6
+  },
+  {
+    "Name": "SafeGuard Arcvédő Pajzs",
+    "Description": "Teljes arcot védő pajzs csiszoláshoz és fúráshoz.",
+    "Price": 6500,
+    "PictureUrl": "/images/products/vedopajzs1.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "SafeGuard",
+    "QuantityInStock": 18
+  },
+  {
+    "Name": "WorkSafe Vágásálló Kesztyű",
+    "Description": "Erős, vágásálló bevonattal ellátott kesztyű.",
+    "Price": 2200,
+    "PictureUrl": "/images/products/kesztyu4.png",
+    "Type": "Védőfelszerelés",
+    "Brand": "WorkSafe",
+    "QuantityInStock": 25
+  }
+]

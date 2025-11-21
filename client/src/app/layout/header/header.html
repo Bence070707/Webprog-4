@@ -1,0 +1,14 @@
+<header class="p-3 w-full bg-white shadow-md min-h-18 max-h-18 fixed top-0 z-50">
+    <div class="flex align-middle items-center justify-between max-w-screen-2xl mx-auto">
+        <img routerLink="/" src="/images/products/logo.png" alt="app logo" class="max-h-12 cursor-pointer" />
+        <nav class="flex gap-3 my-2 uppercase text-xl">
+
+            <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+            <a routerLink="/stock-create" routerLinkActive="active">Create Stock</a>
+        </nav>
+
+    </div>
+</header>
+@if(busyService.loading()){
+<mat-progress-bar mode="indeterminate" class="fixed top-18 z-50 bg-gray-800"></mat-progress-bar>
+}

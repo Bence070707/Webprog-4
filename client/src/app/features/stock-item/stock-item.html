@@ -1,0 +1,16 @@
+@if(product; as product){
+
+<mat-card class="product-card">
+    <img src="{{product.pictureUrl == '' || product.pictureUrl == null ? 'images/products/fallbackimage.jpg' : product.pictureUrl}}" class="rounded-t-lg object-cover w-full h-full" alt="image of {{product.name}}" (error)="onImageError()"/>
+    <mat-card-content class="mt-2">
+        <h2 class="text-sm font-semibold uppercase">{{product.name}}</h2>
+        <p class="font-light">{{product.price | currency}}</p>
+    </mat-card-content>
+    <mat-card-actions>
+        <button mat-stroked-button class="w-full" routerLink="/product/{{product.id}}">
+            <mat-icon>info</mat-icon>
+            Details
+        </button>
+    </mat-card-actions>
+</mat-card>
+}
